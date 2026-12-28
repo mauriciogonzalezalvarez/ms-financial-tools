@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Secuencia: Carga CSV, Guardrail y Google Colab",
+    "locale": "es",
+    "output": "docs/diagrams/api-sequence.html",
+    "quality_profile": "showcase"
+  },
+  "participants": [
+    { "id": "user", "label": "Usuario", "sublabel": "PowerShell / Swagger", "type": "external" },
+    { "id": "api", "label": "FastAPI v1", "sublabel": "stateless :8000", "type": "backend" },
+    { "id": "parser", "label": "FileParser", "sublabel": "CSV/XLSX/JSON", "type": "backend" },
+    { "id": "guard", "label": "Guardrails", "sublabel": "compute limits", "type": "security" },
+    { "id": "engine", "label": "Domain Engine", "sublabel": "NumPy / SciPy", "type": "backend" },
+    { "id": "colab", "label": "Google Colab", "sublabel": "GPU / Numba", "type": "cloud" }
+  ],
+  "messages": [
+    { "id": "m1", "from": "user", "to": "api", "label": "POST /v1/data/parse-file", "y": 165, "variant": "emphasis" },
+    { "id": "m2", "from": "api", "to": "parser", "label": "parse_market_data_bytes()", "y": 210 },
+    { "id": "m3", "from": "parser", "to": "api", "label": "NormalizedMarketData", "y": 255, "variant": "dashed" },
+    { "id": "m4", "from": "api", "to": "user", "label": "200 OK JSON estándar", "y": 300, "variant": "dashed" },
+    { "id": "m5", "from": "user", "to": "api", "label": "monte-carlo (250k sims)", "y": 355, "variant": "emphasis" },
+    { "id": "m6", "from": "api", "to": "guard", "label": "check limit", "y": 400, "variant": "security" },
+    { "id": "m7", "from": "guard", "to": "api", "label": "ComputeLimitExceeded", "y": 445, "variant": "security" },
+    { "id": "m8", "from": "api", "to": "user", "label": "422 + colab_handoff_hint", "y": 490, "variant": "dashed" },
+    { "id": "m9", "from": "user", "to": "colab", "label": "subir job_payload.json", "y": 545, "variant": "dashed" },
+    { "id": "m10", "from": "colab", "to": "user", "label": "exportar job_result.json", "y": 590, "variant": "dashed" },
+    { "id": "m11", "from": "user", "to": "api", "label": "monte-carlo (5k sims)", "y": 645, "variant": "emphasis" },
+    { "id": "m12", "from": "api", "to": "engine", "label": "run_monte_carlo()", "y": 690 },
+    { "id": "m13", "from": "engine", "to": "api", "label": "MonteCarloResult", "y": 735, "variant": "dashed" },
+    { "id": "m14", "from": "api", "to": "user", "label": "200 OK resultado", "y": 780, "variant": "dashed" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Reuso de Esquema", "items": ["parse-file entrega el mismo JSON que consumen la API y Colab"] },
+    { "dot": "rose", "title": "Protección Local", "items": ["Sin túneles remotos ni sesiones efímeras acopladas al backend"] }
+  ]
+}

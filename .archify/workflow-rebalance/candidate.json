@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Flujo de Rebalanceo y Guardrails",
+    "locale": "es",
+    "output": "docs/diagrams/rebalance-workflow.html",
+    "quality_profile": "showcase"
+  },
+  "lanes": [
+    { "id": "input", "label": "Entrada y Configuración" },
+    { "id": "core", "label": "Cálculo de Rebalanceo" },
+    { "id": "policy", "label": "Políticas y Guardrails", "variant": "exception" }
+  ],
+  "phases": [
+    { "id": "intake", "label": "Validación", "fromCol": 0, "toCol": 1 },
+    { "id": "compute", "label": "Cómputo Decimal", "fromCol": 2, "toCol": 3, "variant": "emphasis" },
+    { "id": "output", "label": "Resultado", "fromCol": 4, "toCol": 5, "variant": "dashed" }
+  ],
+  "mainPath": ["req", "validate", "drift", "round", "orders", "result"],
+  "nodes": [
+    { "id": "req", "lane": "input", "col": 0, "type": "external", "label": "Request HTTP", "sublabel": "holdings + target" },
+    { "id": "validate", "lane": "input", "col": 1, "type": "security", "label": "Precios y Pesos", "sublabel": "Stock.current_price" },
+    { "id": "drift", "lane": "core", "col": 2, "type": "backend", "label": "Universo y Drift", "sublabel": "target - current" },
+    { "id": "round", "lane": "core", "col": 3, "type": "backend", "label": "Modo de Redondeo", "sublabel": "fractional / whole" },
+    { "id": "orders", "lane": "core", "col": 4, "type": "backend", "label": "Órdenes y Fees", "sublabel": "BUY / SELL / HOLD" },
+    { "id": "result", "lane": "input", "col": 5, "type": "backend", "label": "RebalanceResult", "sublabel": "pesos + caja final" },
+    { "id": "skip", "lane": "policy", "col": 2, "type": "security", "label": "Filtro de Ruido", "sublabel": "drift / min_trade" },
+    { "id": "greedy", "lane": "policy", "col": 3, "type": "messagebus", "label": "Caja Residual", "sublabel": "keep / greedy" }
+  ],
+  "edges": [
+    { "id": "e1", "from": "req", "to": "validate", "variant": "emphasis" },
+    { "id": "e2", "from": "validate", "to": "drift", "label": "V > 0", "variant": "emphasis" },
+    { "id": "e3", "from": "drift", "to": "skip", "label": "bajo umbral", "variant": "dashed" },
+    { "id": "e4", "from": "drift", "to": "round", "variant": "emphasis" },
+    { "id": "e5", "from": "round", "to": "greedy", "label": "whole_shares", "variant": "dashed" },
+    { "id": "e6", "from": "greedy", "to": "orders", "variant": "default" },
+    { "id": "e7", "from": "round", "to": "orders", "variant": "emphasis" },
+    { "id": "e8", "from": "orders", "to": "result", "variant": "emphasis" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Precisión Decimal", "items": ["Sin errores de punto flotante binario", "Liquida activos fuera del target"] },
+    { "dot": "emerald", "title": "Control de Costos", "items": ["drift_threshold evita rotación innecesaria", "min_trade_amount y comisiones opcionales"] }
+  ]
+}

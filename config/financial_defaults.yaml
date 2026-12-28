@@ -1,0 +1,57 @@
+# Default configuration for ms-financial-tools.
+# Precedence cascade (lowest -> highest):
+#   1. Component defaults (this YAML file + MS_FIN_* environment variables)
+#   2. Component instance overrides (passed to Python service/class constructors)
+#   3. Request-level overrides (passed in HTTP payloads or query/form params)
+
+app:
+  name: ms-financial-tools
+  version: 0.1.0
+  environment: local
+  log_level: INFO
+
+rebalance:
+  mode: fractional                # fractional | whole_shares
+  residual_cash_policy: keep_cash # keep_cash | greedy_allocate
+  drift_threshold: 0.0            # minimum absolute weight drift (0.01 = 1%)
+  min_trade_amount: 0.0           # minimum order value in portfolio currency
+  commission_bps: 0.0             # proportional transaction cost in basis points
+  fixed_fee: 0.0                  # fixed commission per trade order
+  allocation_tolerance: 0.0001    # allowed |sum(weights) - 1.0|
+
+analytics:
+  annualization_factor: 252
+  risk_free_rate: 0.04            # annualized risk-free rate (e.g., 0.04 = 4%)
+  return_type: simple             # simple | log
+  covariance_method: ledoit_wolf  # ledoit_wolf | sample | ewma
+  ewma_lambda: 0.94               # RiskMetrics decay factor when method == ewma
+  psd_min_eigenvalue: 1.0e-8      # floor for positive semi-definite covariance repair
+  default_min_weight: 0.0
+  default_max_weight: 1.0
+  allow_short: false
+
+monte_carlo:
+  default_simulations: 5000
+  default_horizon_days: 252
+  default_method: gbm             # gbm | block_bootstrap
+  default_block_size: 20
+  default_percentiles: [5, 25, 50, 75, 95]
+  default_confidence_level: 0.95
+
+efficient_frontier:
+  default_points: 25
+
+black_litterman:
+  default_tau: 0.05
+  default_risk_aversion: 2.5
+
+compute_guardrails:
+  max_simulations_local: 50000
+  max_assets_local: 50
+  max_frontier_points_local: 200
+  max_upload_size_mb: 10
+  allow_heavy_local_default: false
+
+market_data:
+  cache_dir: .cache/market_data
+  cache_ttl_seconds: 3600

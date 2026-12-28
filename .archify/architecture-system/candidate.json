@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Arquitectura de ms-financial-tools",
+    "locale": "es",
+    "output": "docs/diagrams/system-architecture.html",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    { "id": "client", "type": "external", "label": "Cliente / Swagger", "sublabel": "HTTP + Multipart", "pos": [40, 210], "size": [140, 62] },
+    { "id": "api", "type": "backend", "label": "FastAPI REST v1", "sublabel": "Stateless :8000", "pos": [290, 210], "size": [148, 62] },
+    { "id": "config", "type": "security", "label": "Config Cascade", "sublabel": "YAML + env + req", "pos": [290, 70], "size": [148, 60] },
+    { "id": "parser", "type": "backend", "label": "File Parser", "sublabel": "CSV / XLSX / JSON", "pos": [290, 355], "size": [148, 60] },
+    { "id": "guardrails", "type": "security", "label": "Compute Guardrails", "sublabel": "limits & 422 hint", "pos": [555, 70], "size": [155, 60] },
+    { "id": "portfolio", "type": "backend", "label": "Portfolio Core", "sublabel": "Stock & rebalance", "pos": [555, 195], "size": [155, 60] },
+    { "id": "analytics", "type": "backend", "label": "Analytics Engines", "sublabel": "MC / EF / HRP / BL", "pos": [555, 305], "size": [155, 62] },
+    { "id": "stats", "type": "backend", "label": "Statistics & PSD", "sublabel": "Ledoit-Wolf / EWMA", "pos": [820, 305], "size": [155, 62] },
+    { "id": "colab", "type": "cloud", "label": "Google Colab", "sublabel": "Notebooks GPU/Numba", "pos": [1055, 70], "size": [155, 60] },
+    { "id": "yfinance", "type": "cloud", "label": "yfinance Adapter", "sublabel": "opcional + caché", "pos": [555, 420], "size": [155, 60] }
+  ],
+  "boundaries": [
+    { "kind": "security-group", "label": "Local Stateless Service (Python 3.12)", "wraps": ["api", "config", "parser", "guardrails", "portfolio", "analytics", "stats"] }
+  ],
+  "connections": [
+    { "id": "client-api", "from": "client", "to": "api", "label": "JSON / file", "variant": "emphasis" },
+    { "id": "api-config", "from": "api", "to": "config", "label": "defaults" },
+    { "id": "api-parser", "from": "api", "to": "parser", "label": "upload" },
+    { "id": "api-guardrails", "from": "api", "to": "guardrails", "label": "check", "variant": "security" },
+    { "id": "guardrails-colab", "from": "guardrails", "to": "colab", "label": "422 hint", "variant": "dashed" },
+    { "id": "api-portfolio", "from": "api", "to": "portfolio", "label": "rebalance" },
+    { "id": "api-analytics", "from": "api", "to": "analytics", "label": "quant jobs" },
+    { "id": "analytics-stats", "from": "analytics", "to": "stats", "label": "mu & cov" },
+    { "id": "parser-analytics", "from": "parser", "to": "analytics", "label": "prices", "variant": "dashed" },
+    { "id": "yfinance-analytics", "from": "yfinance", "to": "analytics", "label": "history", "variant": "dashed" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Arquitectura Hexagonal", "items": ["El dominio financiero no depende de FastAPI", "Mismo paquete ejecutable en local y Colab"] },
+    { "dot": "emerald", "title": "Parametría y Carga", "items": ["Cascada de 3 niveles: YAML/env, instancia y request", "Parser normaliza CSV/XLSX/JSON wide o long"] },
+    { "dot": "rose", "title": "Guardrails y Colab", "items": ["Límites locales devuelven HTTP 422 con hint", "Override explícito con allow_heavy_local=true"] }
+  ]
+}

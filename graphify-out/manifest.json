@@ -1,0 +1,422 @@
+{
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\.archify\\architecture-system\\candidate.json": {
+    "mtime": 1798414841.5614076,
+    "seen": 1798418309.3350947,
+    "ast_hash": "80585bd697f4e03e2eccaec8d767e6bf",
+    "semantic_hash": "80585bd697f4e03e2eccaec8d767e6bf"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\.archify\\lifecycle-compute\\candidate.json": {
+    "mtime": 1798417131.4859312,
+    "seen": 1798418309.3350947,
+    "ast_hash": "465ea3a6bf4193f58eeac83bed5d0c79",
+    "semantic_hash": "465ea3a6bf4193f58eeac83bed5d0c79"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\.archify\\sequence-api\\candidate.json": {
+    "mtime": 1798417123.0682912,
+    "seen": 1798418309.3350947,
+    "ast_hash": "c00520aef434c9fa1049508a9c2f0d45",
+    "semantic_hash": "c00520aef434c9fa1049508a9c2f0d45"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\.archify\\workflow-rebalance\\candidate.json": {
+    "mtime": 1798414789.788114,
+    "seen": 1798418309.3350947,
+    "ast_hash": "af4eb5b0714b81dff34e64182b5888bb",
+    "semantic_hash": "af4eb5b0714b81dff34e64182b5888bb"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\api-sequence.browser-check.json": {
+    "mtime": 1798417137.5642178,
+    "seen": 1798418309.3350947,
+    "ast_hash": "868c2e930d872c409e6c948fe6028e6c",
+    "semantic_hash": "868c2e930d872c409e6c948fe6028e6c"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\api-sequence.delivery.json": {
+    "mtime": 1798417135.5942671,
+    "seen": 1798418309.3350947,
+    "ast_hash": "0741ab3e6375b42f1e046f65d98cc0e1",
+    "semantic_hash": "0741ab3e6375b42f1e046f65d98cc0e1"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\api-sequence.finalize-summary.json": {
+    "mtime": 1798417137.7236936,
+    "seen": 1798418309.3350947,
+    "ast_hash": "631a89baf1924611e38cb82623dca6c7",
+    "semantic_hash": "631a89baf1924611e38cb82623dca6c7"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\api-sequence.finalize.json": {
+    "mtime": 1798417137.693298,
+    "seen": 1798418309.3350947,
+    "ast_hash": "dcfad1f3ceed6dc482344f339dadcf69",
+    "semantic_hash": "dcfad1f3ceed6dc482344f339dadcf69"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\compute-lifecycle.browser-check.json": {
+    "mtime": 1798417134.686342,
+    "seen": 1798418309.3350947,
+    "ast_hash": "7eefd195a0fe30d14adff0d5c8b41663",
+    "semantic_hash": "7eefd195a0fe30d14adff0d5c8b41663"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\compute-lifecycle.delivery.json": {
+    "mtime": 1798417132.4640555,
+    "seen": 1798418309.3350947,
+    "ast_hash": "e3a3cb0de2b8f24b72dae1d3bfb93f55",
+    "semantic_hash": "e3a3cb0de2b8f24b72dae1d3bfb93f55"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\compute-lifecycle.finalize-summary.json": {
+    "mtime": 1798417134.87116,
+    "seen": 1798418309.3350947,
+    "ast_hash": "87257050795a1409662d8fc4975f0a4f",
+    "semantic_hash": "87257050795a1409662d8fc4975f0a4f"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\compute-lifecycle.finalize.json": {
+    "mtime": 1798417134.8370135,
+    "seen": 1798418309.3350947,
+    "ast_hash": "fc98ec9b361fe50cb6571594e6105969",
+    "semantic_hash": "fc98ec9b361fe50cb6571594e6105969"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\rebalance-workflow.browser-check.json": {
+    "mtime": 1798414817.6052377,
+    "seen": 1798418309.3350947,
+    "ast_hash": "e30ee7d7a0dde07d7a99131507dec4bc",
+    "semantic_hash": "e30ee7d7a0dde07d7a99131507dec4bc"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\rebalance-workflow.delivery.json": {
+    "mtime": 1798414815.3434741,
+    "seen": 1798418309.3350947,
+    "ast_hash": "67b64168b3a592f54021cfae3e2811b2",
+    "semantic_hash": "67b64168b3a592f54021cfae3e2811b2"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\rebalance-workflow.finalize-summary.json": {
+    "mtime": 1798414817.7419128,
+    "seen": 1798418309.3350947,
+    "ast_hash": "e606dea23a864d240b26eab3ed5602ea",
+    "semantic_hash": "e606dea23a864d240b26eab3ed5602ea"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\rebalance-workflow.finalize.json": {
+    "mtime": 1798414817.7227733,
+    "seen": 1798418309.3350947,
+    "ast_hash": "5cdc1dbb8fb91cd2ad41332c5460e46b",
+    "semantic_hash": "5cdc1dbb8fb91cd2ad41332c5460e46b"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\system-architecture.browser-check.json": {
+    "mtime": 1798414850.9162414,
+    "seen": 1798418309.3350947,
+    "ast_hash": "e67629fff57b1c30202326afb539365e",
+    "semantic_hash": "e67629fff57b1c30202326afb539365e"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\system-architecture.delivery.json": {
+    "mtime": 1798414848.7742236,
+    "seen": 1798418309.3350947,
+    "ast_hash": "221925dd007c36dbf8d2e47546cb7732",
+    "semantic_hash": "221925dd007c36dbf8d2e47546cb7732"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\system-architecture.finalize-summary.json": {
+    "mtime": 1798414851.0656173,
+    "seen": 1798418309.3350947,
+    "ast_hash": "82b98f0a4e51565571ffafd2b41d0b15",
+    "semantic_hash": "82b98f0a4e51565571ffafd2b41d0b15"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\system-architecture.finalize.json": {
+    "mtime": 1798414851.0321836,
+    "seen": 1798418309.3350947,
+    "ast_hash": "56eb63ad2b0c12b53d3c40a0022ae36f",
+    "semantic_hash": "56eb63ad2b0c12b53d3c40a0022ae36f"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\examples\\rebalance_demo.py": {
+    "mtime": 1798414817.9689248,
+    "seen": 1798418309.3350947,
+    "ast_hash": "10e9cf66934a98643f265bf54771caa0",
+    "semantic_hash": "10e9cf66934a98643f265bf54771caa0"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\pyproject.toml": {
+    "mtime": 1798414561.5430562,
+    "seen": 1798418309.3350947,
+    "ast_hash": "27ec469934ac38b53df714e7ced74523",
+    "semantic_hash": "27ec469934ac38b53df714e7ced74523"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\__init__.py": {
+    "mtime": 1798414579.3101928,
+    "seen": 1798418309.3350947,
+    "ast_hash": "c3d1c400d495129ec1ac5f71bab70ffb",
+    "semantic_hash": "c3d1c400d495129ec1ac5f71bab70ffb"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\adapters\\__init__.py": {
+    "mtime": 1798414703.7537003,
+    "seen": 1798418309.3350947,
+    "ast_hash": "7b3155a162de85715298c04c49b65986",
+    "semantic_hash": "7b3155a162de85715298c04c49b65986"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\adapters\\colab\\__init__.py": {
+    "mtime": 1798414704.4048455,
+    "seen": 1798418309.3350947,
+    "ast_hash": "fe96bac1ed45b1275b1f8113fbb4c230",
+    "semantic_hash": "fe96bac1ed45b1275b1f8113fbb4c230"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\adapters\\colab\\handoff.py": {
+    "mtime": 1798414704.5090911,
+    "seen": 1798418309.3350947,
+    "ast_hash": "afb9212d305e9938b6b0b92499fff92c",
+    "semantic_hash": "afb9212d305e9938b6b0b92499fff92c"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\adapters\\market_data\\__init__.py": {
+    "mtime": 1798414703.857246,
+    "seen": 1798418309.3350947,
+    "ast_hash": "a29b1408ee1d881ac2c1a781bb7d7c1c",
+    "semantic_hash": "a29b1408ee1d881ac2c1a781bb7d7c1c"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\adapters\\market_data\\base.py": {
+    "mtime": 1798414703.9578848,
+    "seen": 1798418309.3350947,
+    "ast_hash": "a14dcd8deb70078cb105aea27ccc333b",
+    "semantic_hash": "a14dcd8deb70078cb105aea27ccc333b"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\adapters\\market_data\\file_parser.py": {
+    "mtime": 1798414939.8895087,
+    "seen": 1798418309.3350947,
+    "ast_hash": "d60da7f59c4dbcc7a6812ba9c642fb65",
+    "semantic_hash": "d60da7f59c4dbcc7a6812ba9c642fb65"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\adapters\\market_data\\sample_data.py": {
+    "mtime": 1798414704.1928775,
+    "seen": 1798418309.3350947,
+    "ast_hash": "f7bed531fcdaae7d0bcbb5cc1bd5e0c6",
+    "semantic_hash": "f7bed531fcdaae7d0bcbb5cc1bd5e0c6"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\adapters\\market_data\\yfinance_provider.py": {
+    "mtime": 1798414939.996746,
+    "seen": 1798418309.3350947,
+    "ast_hash": "8943d47bc1718aa33ea069e57cc80fd5",
+    "semantic_hash": "8943d47bc1718aa33ea069e57cc80fd5"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\api\\__init__.py": {
+    "mtime": 1798414743.4779189,
+    "seen": 1798418309.3350947,
+    "ast_hash": "f6cf65c4d2cf519bf205838c2fe709b6",
+    "semantic_hash": "f6cf65c4d2cf519bf205838c2fe709b6"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\api\\dependencies.py": {
+    "mtime": 1798414743.7874792,
+    "seen": 1798418309.3350947,
+    "ast_hash": "a540879d31ade586672efaaac247efba",
+    "semantic_hash": "a540879d31ade586672efaaac247efba"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\api\\main.py": {
+    "mtime": 1798414744.2100196,
+    "seen": 1798418309.3350947,
+    "ast_hash": "2e0c9e3cddb5f2d7ea045a4a8723cc12",
+    "semantic_hash": "2e0c9e3cddb5f2d7ea045a4a8723cc12"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\api\\schemas.py": {
+    "mtime": 1798414931.5621736,
+    "seen": 1798418309.3350947,
+    "ast_hash": "ef874ef4872149befecdfd874287a76c",
+    "semantic_hash": "ef874ef4872149befecdfd874287a76c"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\api\\v1\\__init__.py": {
+    "mtime": 1798414743.5797613,
+    "seen": 1798418309.3350947,
+    "ast_hash": "99d68f324cef639cdd96c2e5cdd7694f",
+    "semantic_hash": "99d68f324cef639cdd96c2e5cdd7694f"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\api\\v1\\analytics.py": {
+    "mtime": 1798414931.5587852,
+    "seen": 1798418309.3350947,
+    "ast_hash": "218b9be12bc5ea45e397197a102aed8d",
+    "semantic_hash": "218b9be12bc5ea45e397197a102aed8d"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\api\\v1\\data.py": {
+    "mtime": 1798414744.1007373,
+    "seen": 1798418309.3350947,
+    "ast_hash": "676ab4fb00d12b16cdbacaed278cf2f5",
+    "semantic_hash": "676ab4fb00d12b16cdbacaed278cf2f5"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\api\\v1\\portfolio.py": {
+    "mtime": 1798414931.5587852,
+    "seen": 1798418309.3350947,
+    "ast_hash": "5d5509bd439eeadaafab07f3324cb8d0",
+    "semantic_hash": "5d5509bd439eeadaafab07f3324cb8d0"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\config.py": {
+    "mtime": 1798414579.5490334,
+    "seen": 1798418309.3350947,
+    "ast_hash": "42efe26f233a7a2902ecbff02d18f728",
+    "semantic_hash": "42efe26f233a7a2902ecbff02d18f728"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\__init__.py": {
+    "mtime": 1798414617.934003,
+    "seen": 1798418309.3350947,
+    "ast_hash": "6c480b8417134615d0e80f9bfc17dfdd",
+    "semantic_hash": "6c480b8417134615d0e80f9bfc17dfdd"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\analytics\\__init__.py": {
+    "mtime": 1798414680.981275,
+    "seen": 1798418309.3350947,
+    "ast_hash": "e9d87eb96afe09eb14b51d3e3990ea69",
+    "semantic_hash": "e9d87eb96afe09eb14b51d3e3990ea69"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\analytics\\backtest.py": {
+    "mtime": 1798414680.8680954,
+    "seen": 1798418309.3350947,
+    "ast_hash": "8c9a70614bc8b7f01a9170ad3f92b055",
+    "semantic_hash": "8c9a70614bc8b7f01a9170ad3f92b055"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\analytics\\efficient_frontier.py": {
+    "mtime": 1798414931.5587852,
+    "seen": 1798418309.3350947,
+    "ast_hash": "8280967830b76ba711deebd278247645",
+    "semantic_hash": "8280967830b76ba711deebd278247645"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\analytics\\metrics.py": {
+    "mtime": 1798414931.5621736,
+    "seen": 1798418309.3350947,
+    "ast_hash": "bfb18bb78c4690f7268daeda4e800b74",
+    "semantic_hash": "bfb18bb78c4690f7268daeda4e800b74"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\analytics\\monte_carlo.py": {
+    "mtime": 1798414680.3989682,
+    "seen": 1798418309.3350947,
+    "ast_hash": "56bc2c7a85119bf1c8c5c7c0224a2452",
+    "semantic_hash": "56bc2c7a85119bf1c8c5c7c0224a2452"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\analytics\\optimization.py": {
+    "mtime": 1798414931.5621736,
+    "seen": 1798418309.3350947,
+    "ast_hash": "ad18c1b02d07f6b0f0b05d876cc9ab9c",
+    "semantic_hash": "ad18c1b02d07f6b0f0b05d876cc9ab9c"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\analytics\\statistics.py": {
+    "mtime": 1798414680.2803903,
+    "seen": 1798418309.3350947,
+    "ast_hash": "90335da72a02d38f032fd3980c700fd0",
+    "semantic_hash": "90335da72a02d38f032fd3980c700fd0"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\portfolio\\__init__.py": {
+    "mtime": 1798414617.833124,
+    "seen": 1798418309.3350947,
+    "ast_hash": "fa07ec36477af09e4c3ef76c11bd663a",
+    "semantic_hash": "fa07ec36477af09e4c3ef76c11bd663a"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\portfolio\\models.py": {
+    "mtime": 1798414940.10988,
+    "seen": 1798418309.3350947,
+    "ast_hash": "8aca4a871e269559dfe789c8501933e3",
+    "semantic_hash": "8aca4a871e269559dfe789c8501933e3"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\portfolio\\portfolio.py": {
+    "mtime": 1798414940.241754,
+    "seen": 1798418309.3350947,
+    "ast_hash": "c1f4893495cb7bc4e860deb32974f80e",
+    "semantic_hash": "c1f4893495cb7bc4e860deb32974f80e"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\domain\\portfolio\\stock.py": {
+    "mtime": 1798414931.5621736,
+    "seen": 1798418309.3350947,
+    "ast_hash": "636541854580536b5a13f4447d365995",
+    "semantic_hash": "636541854580536b5a13f4447d365995"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\src\\ms_financial_tools\\exceptions.py": {
+    "mtime": 1798414579.4425,
+    "seen": 1798418309.3350947,
+    "ast_hash": "0f47ac0688561e53da6afa31f85e9458",
+    "semantic_hash": "0f47ac0688561e53da6afa31f85e9458"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\tests\\integration\\test_api_v1.py": {
+    "mtime": 1798414931.5587852,
+    "seen": 1798418309.3350947,
+    "ast_hash": "10c1c08639209471a78d50ae76dc413e",
+    "semantic_hash": "10c1c08639209471a78d50ae76dc413e"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\tests\\unit\\test_analytics_engines.py": {
+    "mtime": 1798414931.5621736,
+    "seen": 1798418309.3350947,
+    "ast_hash": "c482e0c4b84c95a5aaef5a7a745b973f",
+    "semantic_hash": "c482e0c4b84c95a5aaef5a7a745b973f"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\tests\\unit\\test_file_parser.py": {
+    "mtime": 1798414931.5621736,
+    "seen": 1798418309.3350947,
+    "ast_hash": "4842adf4a4c4b321e690924d878126df",
+    "semantic_hash": "4842adf4a4c4b321e690924d878126df"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\tests\\unit\\test_portfolio_properties.py": {
+    "mtime": 1798414841.9554038,
+    "seen": 1798418309.3350947,
+    "ast_hash": "dc7057223bdc804287d0bfa783b4eff7",
+    "semantic_hash": "dc7057223bdc804287d0bfa783b4eff7"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\tests\\unit\\test_portfolio_rebalance.py": {
+    "mtime": 1798414841.8490791,
+    "seen": 1798418309.3350947,
+    "ast_hash": "391e9791fdefeb702a601605c749fb35",
+    "semantic_hash": "391e9791fdefeb702a601605c749fb35"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\.agents\\skills\\colab-compute-handoff\\SKILL.md": {
+    "mtime": 1798414769.529856,
+    "seen": 1798418309.3350947,
+    "ast_hash": "4193181cf0d157b0634c05f6eb2e4435",
+    "semantic_hash": "4193181cf0d157b0634c05f6eb2e4435"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\.agents\\skills\\fastapi-quant-service\\SKILL.md": {
+    "mtime": 1798414769.4003468,
+    "seen": 1798418309.3350947,
+    "ast_hash": "81e9b9887ef1df716c72ec688b729b67",
+    "semantic_hash": "81e9b9887ef1df716c72ec688b729b67"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\.agents\\skills\\quant-portfolio-math\\SKILL.md": {
+    "mtime": 1798414769.2932506,
+    "seen": 1798418309.3350947,
+    "ast_hash": "a8adfe184b427ad6a8b1b838abfdc56d",
+    "semantic_hash": "a8adfe184b427ad6a8b1b838abfdc56d"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\README.md": {
+    "mtime": 1798417104.7257705,
+    "seen": 1798418309.3350947,
+    "ast_hash": "60349a07ff422262b141cfafd1671ee5",
+    "semantic_hash": "60349a07ff422262b141cfafd1671ee5"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\config\\financial_defaults.yaml": {
+    "mtime": 1798414561.6436045,
+    "seen": 1798418309.3350947,
+    "ast_hash": "0f96039a1079c3f43072fec23def87fc",
+    "semantic_hash": "0f96039a1079c3f43072fec23def87fc"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\API_TESTING.md": {
+    "mtime": 1798417104.6178286,
+    "seen": 1798418309.3350947,
+    "ast_hash": "da006a3d7215f4fbbb2f4d44958ab068",
+    "semantic_hash": "da006a3d7215f4fbbb2f4d44958ab068"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\README.md": {
+    "mtime": 1798417236.317722,
+    "seen": 1798418309.3350947,
+    "ast_hash": "00debd2f7212fe64aced647c510e296a",
+    "semantic_hash": "00debd2f7212fe64aced647c510e296a"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\adr\\0001-local-vs-google-colab.md": {
+    "mtime": 1798414769.7345278,
+    "seen": 1798418309.3350947,
+    "ast_hash": "e8b2835e0156ea6aaad835efd37c9e71",
+    "semantic_hash": "e8b2835e0156ea6aaad835efd37c9e71"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\api-sequence.html": {
+    "mtime": 1798417135.412468,
+    "seen": 1798418309.3350947,
+    "ast_hash": "690a82379c7904b20d1d386e306d7b3b",
+    "semantic_hash": "690a82379c7904b20d1d386e306d7b3b"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\compute-lifecycle.html": {
+    "mtime": 1798417132.3125575,
+    "seen": 1798418309.3350947,
+    "ast_hash": "e5e5f5eee93c878fd11803052cef4cf1",
+    "semantic_hash": "e5e5f5eee93c878fd11803052cef4cf1"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\rebalance-workflow.html": {
+    "mtime": 1798414815.1787426,
+    "seen": 1798418309.3350947,
+    "ast_hash": "ce29be8cccaceeaf073175eeb68aad96",
+    "semantic_hash": "ce29be8cccaceeaf073175eeb68aad96"
+  },
+  "C:\\Users\\mgona\\ProyectosMauro\\ms-financial-tools\\docs\\diagrams\\system-architecture.html": {
+    "mtime": 1798414848.6218262,
+    "seen": 1798418309.3350947,
+    "ast_hash": "39eedba84f4c0ba9ecbb832550deaffa",
+    "semantic_hash": "39eedba84f4c0ba9ecbb832550deaffa"
+  }
+}

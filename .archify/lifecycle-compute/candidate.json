@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "diagram_type": "lifecycle",
+  "meta": {
+    "title": "Ciclo de Vida: Ejecución y Handoff a Colab",
+    "locale": "es",
+    "output": "docs/diagrams/compute-lifecycle.html",
+    "quality_profile": "showcase"
+  },
+  "mainPath": ["received", "validated", "guardrails", "computing", "succeeded"],
+  "states": [
+    { "id": "received", "type": "start", "label": "Received", "sublabel": "Request HTTP v1", "step": "01" },
+    { "id": "validated", "type": "active", "label": "Validated", "sublabel": "Pydantic + cascade", "step": "02" },
+    { "id": "guardrails", "type": "decision", "label": "Guardrail Check", "sublabel": "límites locales", "step": "03" },
+    { "id": "computing", "type": "active", "label": "Computing Local", "sublabel": "NumPy / SciPy", "step": "04" },
+    { "id": "succeeded", "type": "success", "label": "Succeeded 200", "sublabel": "JSON result", "tag": "terminal", "step": "05" },
+    { "id": "rejected", "type": "failure", "label": "Rejected 400", "sublabel": "validación / archivo", "tag": "terminal" },
+    { "id": "solver_error", "type": "failure", "label": "Solver Error 422", "sublabel": "no converge", "tag": "terminal" },
+    { "id": "colab_hint", "type": "waiting", "label": "Colab Hint 422", "sublabel": "colab_handoff_hint", "tag": "handoff" },
+    { "id": "colab_run", "type": "success", "label": "Colab Executed", "sublabel": "GPU / Numba notebook", "tag": "terminal" }
+  ],
+  "transitions": [
+    { "id": "recv-val", "from": "received", "to": "validated", "label": "esquema OK" },
+    { "id": "recv-rej", "from": "received", "to": "rejected", "label": "datos inválidos", "variant": "security" },
+    { "id": "val-guard", "from": "validated", "to": "guardrails", "label": "verificar cotas" },
+    { "id": "guard-comp", "from": "guardrails", "to": "computing", "label": "en límite", "variant": "emphasis" },
+    { "id": "guard-hint", "from": "guardrails", "to": "colab_hint", "label": "excede cota", "variant": "dashed" },
+    { "id": "hint-colab", "from": "colab_hint", "to": "colab_run", "label": "job_payload.json", "variant": "dashed" },
+    { "id": "comp-ok", "from": "computing", "to": "succeeded", "label": "OK", "variant": "emphasis" },
+    { "id": "comp-err", "from": "computing", "to": "solver_error", "label": "infactible", "variant": "security" }
+  ],
+  "cards": [
+    { "dot": "cyan", "title": "Ejecución Segura", "items": ["Límites configurables en financial_defaults.yaml", "Override puntual con allow_heavy_local=true"] },
+    { "dot": "emerald", "title": "Continuidad", "items": ["El payload 422 es directamente consumible por Colab"] }
+  ]
+}
