@@ -24,6 +24,13 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Machine-specific graphify pointer
+# Graphify local state and caches
 graphify-out/.graphify_python
 graphify-out/.graphify_root
+graphify-out/cache/
+
+# Archify build/verification receipts (keep *.html diagrams and .archify/*/candidate.json)
+docs/diagrams/*.finalize.json
+docs/diagrams/*.finalize-summary.json
+docs/diagrams/*.browser-check.json
+docs/diagrams/*.delivery.json
